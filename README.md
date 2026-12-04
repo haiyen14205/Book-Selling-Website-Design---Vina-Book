@@ -1,8 +1,5 @@
 # Book-Selling Website Design – Vinabook (System Analysis & Design)
 
-![Role](https://img.shields.io/badge/Role-Business%20Analyst-blue)
-![Domain](https://img.shields.io/badge/Domain-B2C%20E--Commerce-green)
-![Methodology](https://img.shields.io/badge/Methodology-UML%202.0%20%7C%20ERD%20%7C%20BCE-orange)
 
 ## 1. Project Overview
 
