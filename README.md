@@ -1,6 +1,6 @@
-# VinaBook – Online Bookstore System Design
+### VinaBook – Online Bookstore System Design
 
-## 1. Project Overview
+### 1. Project Overview
 
 **VinaBook** is an academic project focused on the analysis and design of an online bookstore system inspired by [Vinabook](https://www.vinabook.com/).
 
@@ -9,11 +9,11 @@ The project applies software engineering principles to analyze business requirem
 **Course:** Software Design  
 **Institution:** School of Information and Communications Technology – Hanoi University of Industry
 
-## 2. Project Scope
+### 2. Project Scope
 
 The system is designed around two main functional areas:
 
-### Customer Module
+#### Customer Module
 - **Account Management:** User registration, login, and password recovery.
 - **Book Discovery:** Browse categories, search, filter, sort, and view book details.
 - **Shopping Cart:** Add, remove, and update book quantities.
@@ -21,7 +21,7 @@ The system is designed around two main functional areas:
 - **User Information:** View and manage personal account details.
 - **Content & Subscription:** Read articles and subscribe to email notifications.
 
-### Administration Module
+#### Administration Module
 - **User Management:** Manage accounts, approve users, and assign permissions.
 - **Book Catalog Management:** Manage books, categories, authors, suppliers, book types, and images.
 - **Order Management:** Monitor and maintain customer orders.
@@ -29,7 +29,7 @@ The system is designed around two main functional areas:
 - **Content Management:** Create and manage articles.
 - **Service Configuration:** Maintain payment and shipping methods.
 
-## 3. System Analysis & Design
+### 3. System Analysis & Design
 
 The project follows a structured software analysis and design process, covering:
 
@@ -42,7 +42,7 @@ The project follows a structured software analysis and design process, covering:
 - **User Interface Design:** Design customer-facing and administrator-facing interfaces.
 - **Screen Design Modeling:** Develop screen class, screen collaboration, and screen navigation diagrams.
 
-## 4. Key Deliverables
+### 4. Key Deliverables
 
 - Functional requirements and Use Case diagrams.
 - Detailed Use Case specifications.
@@ -52,7 +52,7 @@ The project follows a structured software analysis and design process, covering:
 - Screen class, collaboration, and navigation diagrams.
 - Comprehensive software design documentation.
 
-## 5. Project Information
+### 5. Project Information
 
 - **Project Type:** Academic – Software Analysis & Design
 - **Domain:** E-commerce / Online Bookstore
