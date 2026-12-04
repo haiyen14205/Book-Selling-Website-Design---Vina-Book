@@ -1,103 +1,61 @@
-# Book-Selling Website Design – Vinabook (System Analysis & Design)
-
+# VinaBook – Online Bookstore System Design
 
 ## 1. Project Overview
 
-**Book-Selling Website Design – Vinabook** is a comprehensive Software Analysis & Design project modeled after [Vinabook.com](https://www.vinabook.com/), one of Vietnam's leading online bookstores. 
+**VinaBook** is an academic project focused on the analysis and design of an online bookstore system inspired by [Vinabook](https://www.vinabook.com/).
 
-The project focuses on analyzing real-world e-commerce business operations and translating them into structured functional specifications, a normalized relational data model, UML analysis diagrams, and UI wireframes—bridging the gap between business stakeholders (customers and store administrators) and the engineering team.
+The project applies software engineering principles to analyze business requirements, define system functionalities, model data structures, and design user interfaces. It aims to establish a comprehensive system design that supports online book purchasing and administrative operations.
 
-* **Institution:** School of Information and Communications Technology – Hanoi University of Industry (HaUI)
-* **Course:** Software Design (Thiết kế phần mềm) – 2025
-* **Team Size:** 5 members (Group 4)
-* **My Role:** Business Analyst (Content & Editorial Module Owner)
-* **Domain:** B2C E-Commerce (Online Book Retail)
+**Course:** Software Design  
+**Institution:** School of Information and Communications Technology – Hanoi University of Industry
 
----
+## 2. Project Scope
 
-## 2. System Scope & Architecture
+The system is designed around two main functional areas:
 
-The overall system architecture encompasses **28 Use Cases** divided into two primary portals and supported by **18 normalized database entities**:
+### Customer Module
+- **Account Management:** User registration, login, and password recovery.
+- **Book Discovery:** Browse categories, search, filter, sort, and view book details.
+- **Shopping Cart:** Add, remove, and update book quantities.
+- **Order Management:** Place orders and view order information.
+- **User Information:** View and manage personal account details.
+- **Content & Subscription:** Read articles and subscribe to email notifications.
 
-### Front-End (Customer Portal – 15 Use Cases)
-* **Product Discovery:** Browse 2-level categories (`DANHMUCCAP1`, `DANHMUCCAP2`), search books by title, quick-view book summaries, view detailed book info (with active promotions and authors), filter (by supplier, author, price, book type), and sort products.
-* **Shopping & Orders:** Manage shopping cart (add, increment/decrement quantity, remove items), place orders, and view order details.
-* **Account & Content:** Register, login, recover password via email, manage personal profile & multiple shipping addresses, subscribe to newsletters, and **read editorial articles**.
+### Administration Module
+- **User Management:** Manage accounts, approve users, and assign permissions.
+- **Book Catalog Management:** Manage books, categories, authors, suppliers, book types, and images.
+- **Order Management:** Monitor and maintain customer orders.
+- **Promotion Management:** Manage promotional campaigns and discount codes.
+- **Content Management:** Create and manage articles.
+- **Service Configuration:** Maintain payment and shipping methods.
 
-### Back-End (Admin Portal – 13 Use Cases)
-* **Order & Account Governance:** Filter, approve (`Chờ xác nhận` $\rightarrow$ `Đang vận chuyển`), and delete orders; approve (`Chờ duyệt` $\rightarrow$ `Hoạt động`), lock (`Khóa`), and unlock user accounts.
-* **Catalog & Inventory Management:** Full CRUD operations for books (`SACH`), 2-level categories, book types (`LOAISACH`), authors (`TACGIA`), suppliers (`NHACUNGCAP`), and product images (`HINHANH`).
-* **Marketing, Content & Configuration:** Manage promotional campaigns (`KHUYENMAI`) with product mapping (`CHITIETKHUYENMAI`), discount codes (`MAGIAMGIA`), **editorial articles (`BAIVIET`)**, payment methods, and shipping methods.
+## 3. System Analysis & Design
 
----
+The project follows a structured software analysis and design process, covering:
 
-## 3. My Key Contributions & Deep-Dive Ownership
+- **Functional Requirements Analysis:** Identify system actors, define functional requirements, and establish system scope.
+- **Use Case Modeling:** Develop Use Case diagrams for customer and administrator functionalities.
+- **Use Case Specifications:** Document business flows, system responses, and alternative scenarios.
+- **Database Design:** Develop an Entity Relationship Diagram (ERD) to model entities, attributes, and relationships.
+- **Sequence Diagrams:** Describe interactions and message flows between system objects.
+- **Analysis Class Diagrams:** Identify system objects, responsibilities, and relationships.
+- **User Interface Design:** Design customer-facing and administrator-facing interfaces.
+- **Screen Design Modeling:** Develop screen class, screen collaboration, and screen navigation diagrams.
 
-Within our 5-member team, I was directly responsible for **end-to-end requirements engineering, database schema mapping, UML system analysis, and UI/UX wireframing** for the **Content & Editorial Module** (`BAIVIET` & `HINHANHBAIVIET`), alongside contributing to the overall system ERD and consolidated diagrams:
+## 4. Key Deliverables
 
-### A. Functional & Requirements Specification
-Authored detailed Use Case Specifications (preconditions, basic flows, CRUD logic, and database mappings) for 2 core Use Cases:
-1. **View Article (`Xem bài viết` – Front-end):** 
-   * Defined the end-to-end retrieval flow when customers select editorial content (e.g., Company Introduction, Recruitment, Agency Programs, Privacy & Return Policies) from the homepage, querying article metadata from `BAIVIET` and associated media from `HINHANHBAIVIET`.
-2. **Manage Articles (`Quản lý bài viết` – Back-end):** 
-   * Specified full CRUD workflows for administrators: listing articles, creating new articles with auto-generated IDs (`MaBaiViet`, `MaAnhBaiViet`), editing existing content/image paths, and deleting records with confirmation safeguards across `BAIVIET` and `HINHANHBAIVIET`.
+- Functional requirements and Use Case diagrams.
+- Detailed Use Case specifications.
+- Entity Relationship Diagram (ERD).
+- Sequence diagrams and analysis class diagrams.
+- Customer and administrator interface prototypes.
+- Screen class, collaboration, and navigation diagrams.
+- Comprehensive software design documentation.
 
-### B. Object-Oriented System Analysis (UML 2.0 – BCE Pattern)
-* Modeled dynamic system interactions using **Sequence Diagrams** (`XemBaiVietController`, `QuanLyBaiVietController`) covering 41 interaction steps across Create, Read, Update, and Delete lifecycles.
-* Constructed **Analysis Class Diagrams** strictly adhering to the **Boundary–Control–Entity (BCE)** architectural pattern (`XemBaiVietUI`, `QuanLyBaiVietUI`, `BaiViet`, `HinhAnhBaiViet`).
+## 5. Project Information
 
-### C. UI/UX Wireframing & Screen Navigation Flows
-* Designed low-fidelity **UI Wireframes** (Homepage article section, Article Detail view, Admin Article Management table, Add/Edit modals, and Delete confirmation dialogs).
-* Modeled **Screen Class Diagrams** (`TrangChuScreen`, `ChiTietBaiVietScreen`, `QuanLyBaiVietScreen`, `ThemBaiVietScreen`, `SuaBaiVietScreen`, `XacNhanXoaScreen`) and **Screen Collaboration Diagrams** to define UI state transitions and form validations.
-
----
-
-## 4. Project Deliverables Summary
-
-| Phase | Deliverable | Scope & Artifacts |
-| :--- | :--- | :--- |
-| **1. Requirements** | **Use Case Diagrams & Specifications** | Overall (28), Front-end (15), and Back-end (13) Use Case diagrams, plus detailed specifications for **10 core Use Cases** (*View Book Details, Search Books, Cart Management, Account Info, **View Articles**, Order Maintenance, Book Management, Promotion Management, Account Maintenance, **Article Management***). |
-| **2. Data Modeling** | **Entity-Relationship Diagram (ERD)** | 18-entity relational schema: `SACH`, `DANHMUCCAP1`, `DANHMUCCAP2`, `LOAISACH`, `TACGIA`, `NHACUNGCAP`, `HINHANH`, `GIOHANG`, `CHITIETGIOHANG`, `DONHANG`, `CHITIETDONHANG`, `KHUYENMAI`, `CHITIETKHUYENMAI`, `MAGIAMGIA`, `TAIKHOAN`, `KHACHHANG`, `DIACHI`, `NHANVIEN`, `PHUONGTHUCTHANHTOAN`, `PHUONGTHUCVANCHUYEN`, **`BAIVIET`**, **`HINHANHBAIVIET`**, and `SACH_TACGIA`. |
-| **3. System Analysis** | **Sequence & Analysis Class Diagrams** | Step-by-step UML Sequence diagrams and BCE Analysis Class diagrams for all 10 core Use Cases, plus consolidated System Entity & Primary/Secondary Analysis Class diagrams. |
-| **4. Interface Design** | **Wireframes & Screen Navigation Flows** | Low-fidelity UI mockups, Screen Class diagrams, Screen Collaboration diagrams, and consolidated Screen Navigation maps for both Customer (Primary) and Admin (Secondary) workflows. |
-
----
-
-## 5. Visual Previews (My Module & System Architecture)
-
-*(Note: Full high-resolution diagrams and complete specifications are available in the `/diagrams` and `/docs` directories).*
-
-### System Entity-Relationship Diagram (ERD)
-![ERD Preview](./diagrams/erd.png)
-
-### Article Management – BCE Sequence Diagram (`Quản lý bài viết`)
-![Sequence Diagram Preview](./diagrams/quan-ly-bai-viet-sequence.png)
-
-### Article Management – UI Wireframe Flow
-![Wireframe Preview](./diagrams/quan-ly-bai-viet-wireframe.png)
-
----
-
-## 6. BA Techniques & Tools Demonstrated
-
-* **Requirements Engineering:** Functional decomposition, Use Case specification, CRUD business rule definition, data-to-feature mapping.
-* **System & Data Modeling:** UML 2.0 (Use Case, Sequence, Analysis Class, Screen Class, Screen Collaboration & Navigation Diagrams), Relational Data Modeling (ERD), Boundary–Control–Entity (BCE) pattern.
-* **UI/UX & Prototyping:** Low-fidelity wireframing, modal & state flow specification, user journey mapping.
-* **Tools Used:** Rational Rose (UML & Screen Modeling), Draw.io (UI Wireframes & ERD), Microsoft Word.
-
----
-
-## 7. Repository Structure
-
-```text
-Book-Selling-Website-Design---Vina-Book/
-├── docs/
-│   ├── Book-Selling-Website-Design---Vina-Book.pdf   # Full Software Analysis & Design Report (Recommended for quick view)
-│   └── Book-Selling-Website-Design---Vina-Book.docx  # Original Word Document
-├── diagrams/
-│   ├── erd.png                                       # Full System Entity-Relationship Diagram
-│   ├── use-case-diagram.png                          # Overall, Front-end & Back-end Use Case Diagrams
-│   ├── quan-ly-bai-viet-sequence.png                 # Sequence Diagram: Manage Articles (My Module)
-│   ├── quan-ly-bai-viet-wireframe.png                # UI Wireframe: Manage Articles (My Module)
-│   └── screen-navigation.png                         # Consolidated Screen Navigation Flows
-└── README.md
+- **Project Type:** Academic – Software Analysis & Design
+- **Domain:** E-commerce / Online Bookstore
+- **Reference Platform:** Vinabook
+- **Course:** Software Design
+- **Academic Year:** 2025
